@@ -1,0 +1,33 @@
+Algorithme : Analyse_Phrase
+Variables : c,CARACTERE longueur, nb_mots, nb_voyelles : ENTIER
+
+Début 
+
+longueur ← 0 
+nb_mots ← 1
+nb_voyelles ← 0
+
+Lire(c)
+
+Tant que (c ≠ '.') Faire 
+longueur ← longueur + 1
+
+  Si (c = 'a' OU c = 'e' OU c = 'i' OU c = 'o' OU c = 'u' OU c = 'y' OU 
+      c = 'A' OU c = 'E' OU c = 'I' OU c = 'O' OU c = 'U' OU c = 'Y') Alors
+     nb_voyelles ← nb_voyelles + 1
+  Fin Si
+
+  Si (c = ' ') Alors
+     nb_mots ← nb_mots + 1
+  Fin Si
+
+  Lire(c)
+Fin Tant que
+
+longueur ← longueur + 1
+
+Afficher(longueur) 
+Afficher(nb_mots) 
+Afficher(nb_voyelles) 
+
+Fin
